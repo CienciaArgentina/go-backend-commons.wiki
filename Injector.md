@@ -2,7 +2,7 @@ Injector está pensado para usar de forma sencilla la infraestructura y que aún
 
 Ejemplo:
 
-```golang
+```go
 injector.Initialize()
 db := injector.GetDB("users") // Cuidado, esto es tipo Database, dentro tiene su mock y sqlx
 ```
